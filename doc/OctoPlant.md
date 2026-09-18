@@ -2,6 +2,8 @@
 
 Sys3xxDMCon can be used in combination with [AMDT OctoPlant](https://amdt.com/) to implement a highly sophisticated tightening data management system. It provides seamless backup and change tracking for Rexroth tightening systems (CS351, KE350).
 
+Note that there is now also official documentation from [AMDT](https://amdt.com) in the [myAMDT Octoplant INFO - Supported Devices - Bosch Rexroth Tightening System 350](https://my.amdt.com/kb/octoplant-info/octoplant-info/device-and-software-support/supported-devices-extended-support/bosch-rexroth-system-3xxx#/). Accessing this needs a registration, but a guest account will work.
+
 ## Overview
 
 
